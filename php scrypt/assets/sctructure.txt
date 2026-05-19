@@ -1,0 +1,21 @@
+project/
+│
+├── config.php
+├── demo.php
+├── README.md
+│
+├── dal/
+│   ├── Database.php
+│   ├── RepositoryException.php
+│   ├── AbstractRepository.php
+│   ├── ClientRepository.php
+│   ├── CarRepository.php
+│   ├── ServiceRepository.php
+│   ├── AppointmentRepository.php
+│   └── SparePartRepository.php
+│
+├── sql/
+│   └── schema.sql
+│
+└── docs/
+    └── dal_report.md
